@@ -8,6 +8,7 @@ I build web applications with secure backend APIs, responsive interfaces, and pr
 
 | Project | Focus |
 | --- | --- |
+| **[Premium Studio — Hospitality platform engineering showcase](https://github.com/eball700/premium-studio-showcase)** | Symfony, Doctrine, MySQL, Nuxt, Vue, TypeScript; curated real code, architecture, accessibility and QA evidence. Private commercial product; showcase only. |
 | [MiniCommerce CMS](https://github.com/eball700/MiniCommerce-CMS) | PHP 8, MySQL/PDO and custom MVC; CMS, protected administration and simulated checkout (technical assignment). |
 | [Versalo](https://github.com/eball700/versalo-landing) · [Live demo](https://eball700.github.io/versalo-landing/) | AI-assisted assessment: responsive fictional SaaS landing page and demo signup flow. |
 
